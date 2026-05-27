@@ -1,0 +1,17 @@
+# build output
+build/
+*.o
+*.out
+
+# runtime data
+data/
+data_bak/
+
+# editor
+.vscode/
+
+# logs
+*.log
+
+# system
+.DS_Store
